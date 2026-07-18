@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #1f2937;
+  --primary-orange: #f57c00;
+  --hover-orange: #fb8c00;
+  --dark-bg: #111827;
+  --accent-green: #4caf50;
+  --border-light: #e5e7eb;
+}
+
+@theme inline {
+  --color-primary-orange: var(--primary-orange);
+  --color-hover-orange: var(--hover-orange);
+  --color-dark-bg: var(--dark-bg);
+  --color-accent-green: var(--accent-green);
+  --color-border-light: var(--border-light);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom styles for Admin Control Panel Grid Tables */
+.admin-table-header {
+  @apply bg-slate-50 text-[10px] font-bold text-gray-400 uppercase tracking-wider p-4 border-b border-border-light text-left;
+}
+
+.admin-table-row {
+  @apply p-4 border-b border-border-light text-xs text-dark-bg font-medium align-middle;
+}
+
+/* Glassmorphism */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
