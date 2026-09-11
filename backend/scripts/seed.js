@@ -421,7 +421,7 @@ const seedDatabase = async () => {
       const tractorIdx = Math.floor(Math.random() * seededTractors.length);
       const dealerIdx = Math.floor(Math.random() * dealers.length);
       const typeList = ['general', 'finance', 'insurance', 'dealer', 'offer'];
-      const statusList = ['pending', 'contacted', 'closed'];
+      const statusList = ['pending', 'contacted', 'completed'];
 
       enquiries.push({
         name: i % 2 === 0 ? 'Rohan Sharma' : 'Baldev Singh',
