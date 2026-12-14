@@ -114,14 +114,30 @@ const Footer = () => {
       </div>
 
       {/* Disclaimer and Copyright Bottom Bar */}
-      <div className="bg-black/40 py-8 border-t border-gray-900 text-center text-xs text-gray-500 px-4">
-        <div className="max-w-7xl mx-auto space-y-4">
-          <p className="leading-relaxed max-w-5xl mx-auto">
+      <div className="bg-black/40 py-8 border-t border-gray-900 text-xs text-gray-500">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <p className="leading-relaxed max-w-5xl mx-auto text-center">
             Disclaimer: On Road Tractor is an independent digital marketplace. Prices, images, parameters, colors, and features shown on this website are indicative. Actual on-road parameters depend on showroom dealership margins, registration fees, insurance policies, and regional road taxes. Check with official authorized dealer outlets before committing to a purchase.
           </p>
-          <p>
-            &copy; {new Date().getFullYear()} On Road Tractor. Powered by premium agricultural marketplace engine. All Rights Reserved.
-          </p>
+          <div className="pt-6 border-t border-gray-800/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p className="text-center sm:text-left">
+              &copy; {new Date().getFullYear()} On Road Tractor. All Rights Reserved.
+            </p>
+            <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-1">
+              <Link href="/privacy-policy" className="hover:text-gray-300 transition-colors">
+                Privacy
+              </Link>
+              <span className="text-gray-700" aria-hidden="true">|</span>
+              <Link href="/terms" className="hover:text-gray-300 transition-colors">
+                Terms
+              </Link>
+              <span className="text-gray-700" aria-hidden="true">|</span>
+              <span>
+                Developed by{' '}
+                <span className="font-semibold text-primary-orange">VastoraTech</span>
+              </span>
+            </div>
+          </div>
         </div>
       </div>
 
